@@ -1,0 +1,3 @@
+#!/bin/sh
+# Runs lint-staged on staged files. Enabled by `yarn install` (prepare script sets core.hooksPath).
+npx --no-install lint-staged

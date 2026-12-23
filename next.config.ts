@@ -7,10 +7,11 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  // Compile Tailwind in every CSS file (see loaders/tailwind-loader.cjs).
   turbopack: {
     rules: {
       "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
+        loaders: ["./loaders/tailwind-loader.cjs"],
         as: "*.css",
       },
     },
